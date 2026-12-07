@@ -1,0 +1,8 @@
+/codigo/_build/
+/codigo/deps/
+/codigo/data/
+/documentos/Declaracao_de_Uso_de_IA.pdf
+.env
+.env.*
+!.env.example
+erl_crash.dump
